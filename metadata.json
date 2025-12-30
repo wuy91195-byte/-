@@ -1,0 +1,7 @@
+{
+  "name": "Tom",
+  "description": "Professional assistant for Order Flow trading education, course scripting, and financial knowledge base management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
